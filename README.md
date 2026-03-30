@@ -1,2 +1,1 @@
 # entornosDesarrollo
-skibidi toilet
